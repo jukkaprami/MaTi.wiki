@@ -15,7 +15,6 @@ VMWare verkkoeditori
 
 ![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/Network%20Editor%20v2.png)
 
-1.Valitse NAT-verkko
 
 ## Windows-asetukset
 
