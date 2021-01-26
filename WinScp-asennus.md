@@ -1,4 +1,4 @@
-# WinScp ftp-asiakasohjelmiston asennus
+**# WinScp ftp-asiakasohjelmiston asennus**
 
 ## Latausosoite `https://winscp.net/eng/download.php`
 
@@ -33,11 +33,8 @@ asetus ikkuna
 
 ftp näkymä
 
-![ftp näkymä](https://user-images.githubusercontent.com/77621938/105707651-f25f0000-5f1b-11eb-83c6-7ad161924b66.png)
-
 
 ![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/ftp%20n%C3%A4kym%C3%A4%202.png)
-
 
 | Numero | Osa |
 | ---| ---|
