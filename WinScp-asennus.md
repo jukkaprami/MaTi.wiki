@@ -5,7 +5,7 @@
 ![www sivu](https://user-images.githubusercontent.com/77621938/105703349-c04a9f80-5f15-11eb-9604-67932a20d8be.png)
 
 
-Asennustiedosto WinScp-5.1.7.9-setup.exe
+Asennustiedosto WinScp-5.17.9-setup.exe
 Käynnistä asennus
 
 ![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/asennuksen%20aloitus.png)
