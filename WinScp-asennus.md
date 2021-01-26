@@ -4,7 +4,7 @@
 
 ![www sivu](https://user-images.githubusercontent.com/77621938/105703349-c04a9f80-5f15-11eb-9604-67932a20d8be.png)
 
-ftp-osoite ftp://itftp.raisioakk.fi/
+ftp-osoite `ftp://itftp.raisioakk.fi/`
 
 käyttäjätunnus: itedu
 salasana: Q2werty
