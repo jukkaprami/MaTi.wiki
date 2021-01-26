@@ -1,0 +1,12 @@
+Osoite https://winscp.net/eng/download.php
+
+![www sivu](https://user-images.githubusercontent.com/77621938/105703349-c04a9f80-5f15-11eb-9604-67932a20d8be.png)
+
+ftp-osoite ftp://itftp.raisioakk.fi/
+
+käyttäjätunnus: itedu
+salasana: Q2werty
+
+ftp näkymä
+
+![ftp näkymä](https://user-images.githubusercontent.com/77621938/105707651-f25f0000-5f1b-11eb-83c6-7ad161924b66.png)
