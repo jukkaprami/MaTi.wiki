@@ -35,17 +35,14 @@ ftp näkymä
 
 ![ftp näkymä](https://user-images.githubusercontent.com/77621938/105707651-f25f0000-5f1b-11eb-83c6-7ad161924b66.png)
 
-1.oman tietokoneen kansiot
 
-2.ftp hakemisto
+![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/ftp%20n%C3%A4kym%C3%A4%202.png)
+
 
 | Numero | Osa |
 | ---| ---|
 1 | Oman tietokoneen kansiot
 2 | Ftp hakemisto
-
-
-![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/ftp%20n%C3%A4kym%C3%A4%202.png)
 
 Itse kopiointi tapahtuu joko raahaamalla tiedosto 2:sta 1:seeen tai copy ja paste menetelmällä.
 
