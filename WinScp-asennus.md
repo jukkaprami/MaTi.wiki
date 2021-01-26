@@ -36,4 +36,9 @@ ftp näkymä
 
 ![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/ftp%20n%C3%A4kym%C3%A4%202.png)
 
-itse kopiointi tapahtuu joko raahaamalla tiedosto 2:sta 1:seeen tai copy ja paste menetelmällä.
+Itse kopiointi tapahtuu joko raahaamalla tiedosto 2:sta 1:seeen tai copy ja paste menetelmällä.
+
+Kopiointi nopeus riippuu oman netti-yhteyden nopeudesta.
+
+Lisää itse ftp-protokollasta löytyy osoitteesta `https://en.wikipedia.org/wiki/File_Transfer_Protocol`
+
