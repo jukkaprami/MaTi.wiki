@@ -7,6 +7,10 @@ ftp-osoite ftp://itftp.raisioakk.fi/
 käyttäjätunnus: itedu
 salasana: Q2werty
 
+asetus ikkuna
+
+![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/asetus%20ikkuna.png)
+
 ftp näkymä
 
 ![ftp näkymä](https://user-images.githubusercontent.com/77621938/105707651-f25f0000-5f1b-11eb-83c6-7ad161924b66.png)
