@@ -19,3 +19,5 @@ ftp näkymä
 2.ftp hakemisto
 
 ![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/ftp%20n%C3%A4kym%C3%A4%202.png)
+
+itse kopiointi tapahtuu joko raahaamalla tiedosto 2:sta 1:seeen tai copy ja paste menetelmällä.
