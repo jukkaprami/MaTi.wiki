@@ -18,7 +18,7 @@ salasana: Q2werty
 
 asetus ikkuna
 
-https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/asetus%20ikkuna.png
+![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/asetus%20ikkuna.png)
 
 |numero | osa |
 |--- | --- |
