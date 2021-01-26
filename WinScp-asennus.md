@@ -18,7 +18,18 @@ salasana: Q2werty
 
 asetus ikkuna
 
-![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/asetus%20ikkuna.png)
+https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/asetus%20ikkuna.png
+
+|numero | osa |
+|--- | --- |
+1 | protokolla
+2 | salaus
+3 | ftp-yhteyden osoite
+4 | portti
+5 | käyttäjätunnus
+6 | salasana
+7 | ota yhteys
+8 | peruuta
 
 ftp näkymä
 
