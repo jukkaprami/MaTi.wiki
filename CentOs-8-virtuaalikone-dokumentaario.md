@@ -1,4 +1,4 @@
-## CentOs 8 virtuaalikoneen tiedot
+# CentOs 8 virtuaalikoneen tiedot
 
 ## Virtuaalikoneen asetukset
 
