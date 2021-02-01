@@ -4,7 +4,7 @@
 
 |Asetus | Arvo |
 | ----| ---|
-Nimi | Centos 8 64-bit
+Nimi | CentOs 8 64-bit
 Asennuskohde | d:\
 Prossessori ytimien määrä | 2
 Ram muisti | 8gt
