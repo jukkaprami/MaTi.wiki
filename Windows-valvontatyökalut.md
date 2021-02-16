@@ -37,3 +37,5 @@ Sovellusten resurssien käyttöä voidaan valvoa useilla eri työkaluilla. Graaf
 ![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/resurssien%20k%C3%A4ytt%C3%B6.png)
 
 
+Tiedot on otettu Hp Pavilion pöytäkoneesta, koneessa on Intel Core i5-8400 2,8ghz prosessori,16gt ddr4 muistia ja 240gt ssd m2 kiintolevy.
+Nettiyhteys on Dna Valokuitu laajakaista 200mbs.
