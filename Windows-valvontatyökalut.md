@@ -12,3 +12,17 @@ Sovellusten resurssien käyttöä voidaan valvoa useilla eri työkaluilla. Graaf
 |1 | käyttöprosentit |
 |2 | prosessorin käyttö |
 |3 | tarkat tiedot |
+
+
+### Resurssien valvonta
+
+![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/resurssien%20valvonta.png)
+
+|Asetus | Arvo |
+| ----| ---|
+|1 | suorittimen käyttö |
+|2 | kiintolevyn käyttö |
+|3 | verkon käyttö |
+|4 | muistin käyttö |
+|5 | käyttöhistoria |
+
