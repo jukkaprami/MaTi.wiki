@@ -5,6 +5,14 @@ Sovellusten resurssien käyttöä voidaan valvoa useilla eri työkaluilla. Graaf
 
 ### Tehtävien Hallinta
 
+![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/task%20manager.png)
+
+|Asetus | Arvo |
+| ----| ---|
+|1 | käyttäjän sovellukset |
+|2 | taustalla olevat sovellukset |
+
+
 ![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/Taskmgr_uwHZepdjLC.png)
 
 |Asetus | Arvo |
