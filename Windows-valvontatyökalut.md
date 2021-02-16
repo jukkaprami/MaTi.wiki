@@ -3,7 +3,7 @@ Sovellusten resurssien käyttöä voidaan valvoa useilla eri työkaluilla. Graaf
 
 ![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/Taskmgr_3EwPWuZ1xN.png)
 
-### Suorituskyvyn valvonta
+### Tehtävien Hallinta
 
 ![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/Taskmgr_uwHZepdjLC.png)
 
@@ -25,4 +25,10 @@ Sovellusten resurssien käyttöä voidaan valvoa useilla eri työkaluilla. Graaf
 |3 | verkon käyttö |
 |4 | muistin käyttö |
 |5 | käyttöhistoria |
+
+
+### Suorituskyvyn valvonta
+
+![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/suorituskyvyn%20valvonta.png)
+
 
