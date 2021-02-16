@@ -5,5 +5,10 @@ Sovellusten resurssien käyttöä voidaan valvoa useilla eri työkaluilla. Graaf
 
 ### Suorituskyvyn valvonta
 
-https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/Taskmgr_uwHZepdjLC.png
+![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/Taskmgr_uwHZepdjLC.png)
 
+|Asetus | Arvo |
+| ----| ---|
+|1 | käyttöprosentit |
+|2 | prosessorin käyttö |
+|3 | tarkat tiedot |
