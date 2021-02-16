@@ -34,4 +34,6 @@ Sovellusten resurssien käyttöä voidaan valvoa useilla eri työkaluilla. Graaf
 
 ### Resurssien käyttö historia
 
+![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/resurssien%20k%C3%A4ytt%C3%B6.png)
+
 
