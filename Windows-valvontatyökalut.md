@@ -1,2 +1,4 @@
 # Sovellusten valvonta
 Sovellusten resurssien käyttöä voidaan valvoa useilla eri työkaluilla. Graafisesta käyttöliittymästä saadan tietoja `tehtävien hallinnan`- (task manager), `resurssienvalvonnan`- (resource monitor) sekä `suorituskyvyn valvonta`- (perfomance monitor) sovellusten avulla.
+
+![](https://github.com/jukkaprami/MaTi/blob/main/Docs/Pictures/Taskmgr_3EwPWuZ1xN.png)
